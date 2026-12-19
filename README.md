@@ -24,6 +24,7 @@
 - CS undergraduate at **NTU Singapore**, College of Computing and Data Science
 - Interned at **KPMG India** (Digital Government Advisory) — built a full electoral analytics dashboard and an end-to-end Python data pipeline for a live 2027 state-election campaign
 - **Honourable Mention at NTUTechFest 2026** (100+ teams) for **Job Daddy**, an AI-powered job-matching platform
+- Built a **local-first voice banking agent** (Tencent Cloud Hackathon 2026) and an **autonomous ML research agent** (TikTok TechJam 2026) with my teams
 - Completed **Andrew Ng's Machine Learning Specialization** (Supervised + Unsupervised Learning); moving deeper into AI engineering
 - Full-stack across the web — **React & TypeScript** on the front, **Node/Express & Python** on the back
 - Currently levelling up: **MERN stack**, **Machine Learning**, and **DSA**
@@ -87,7 +88,9 @@
 | Project | Description | Stack |
 |---|---|---|
 | **Electoral Analytics Dashboard** *(KPMG, 2026)* | Full analytics dashboard covering 6 elections (2012–2024, 356+ constituencies) with multi-year comparison, filtering, regional drill-downs and geographic heat maps — powered by a Python pipeline that normalised a decade of messy government spreadsheets into one clean dataset. | React · TypeScript · Vite · Python |
-| **Job Daddy** *(NTUTechFest 2026)* | Honourable Mention (100+ teams). AI job-matching and upskilling platform aggregating listings from 6 sources across 160+ skill tags, with Gemini-powered resume analysis and personalised course roadmaps. | Flask · Jinja · Python · Gemini API |
+| **[Job Daddy](https://github.com/sarthaksinha2201/JobDaddy-AI-Powered-Job-Platform)** *(NTUTechFest 2026)* | Honourable Mention (100+ teams). AI job-matching and upskilling platform aggregating listings from 6 sources across 160+ skill tags, with Gemini-powered resume analysis and personalised course roadmaps. [Live demo &rarr;](https://jobdaddy.vercel.app) | Flask · Jinja · Python · Gemini API |
+| **[Dimon](https://github.com/Shoterz/dimon-gateway)** *(Tencent Cloud Hackathon 2026, team)* | Voice banking agent for the DBS conversational-transaction track. A local Qwen3.5 9B turns speech into a schema-bound intent; deterministic policy, signed receipts and face + voiceprint checks decide what executes, so the LLM can never approve a transfer. Worked across the AI pipeline, backend & security, and frontend. | Python · FastAPI · Local LLMs · Speech AI · OpenCV |
+| **[KuaiRand Research Agent](https://github.com/rbrishi15/kuairand-agent)** *(TikTok TechJam 2026, team)* | Autonomous ML research agent for the KuaiRand-Pure recommendation benchmark. Built submission validation and rank-average ensembling; the final 5-seed DeepFM ensemble beat the official FM baseline on the held-out test set. | PyTorch · Python · Claude API · Docker |
 | **Personal Portfolio** | Live portfolio site with a Node/Express backend — contact form, resume download and visitor counter. | Node · Express · Vercel |
 | **WASH Web Module** *(Piramal Foundation, 2023)* | Co-developed a web support module for the Rural WASH Partners' Forum (Ministry of Jal Shakti, Govt. of India) enabling stakeholder collaboration. | Web |
 
